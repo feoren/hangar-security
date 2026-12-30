@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.hangarverse.com"><img src="https://raw.githubusercontent.com/feoren/feoren/main/assets/logos/hangar-security.svg" alt="Hangar Security logo" width="96" height="96"></a>
+  <a href="https://www.hangarverse.com"><img src="https://raw.githubusercontent.com/feoren/feoren/main/assets/family/hangar-security.webp" alt="Hangar Security: twelve small agents with screen faces on a dark background" width="100%"></a>
 </p>
 
 <h1 align="center">Hangar Security</h1>
